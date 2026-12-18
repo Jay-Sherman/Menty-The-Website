@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/menty.svg">
+
+    <!-- Adobe Font CSS -->
+    <link rel="stylesheet" href="https://use.typekit.net/six5cfx.css">
+
+    <!-- Google Font CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>Menty | Shop</title>
+</head>
+<body>
+    <header class="site-header" id="navbar-placeholder"></header>
+
+    <main class="shop-page">
+        <a href="#navbar-placeholder" class="back-to-top">Back to Top</a>
+
+        <section class="shop-intro" aria-labelledby="shop-title">
+            <div class="shop-intro-inner">
+                <p class="subhead">The Menty Shop</p>
+                <h1 id="shop-title">Little reminders for everyday life.</h1>
+                <p>Explore clothing, accessories, and stationery made to bring a little encouragement into your everyday routine.</p>
+                <button class="shop-cart-trigger" type="button" data-open-cart aria-label="Open shopping cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <!-- Boxicons v4.0.0 https://boxicons.com | License https://docs.boxicons.com/free -->
+                        <path d="M21 6H7.05L5.94 2.68A1 1 0 0 0 4.99 2h-3v2h2.28l3.54 10.63A2 2 0 0 0 9.71 16h7.59a2 2 0 0 0 1.87-1.3l2.76-7.35c.11-.31.07-.65-.11-.92A1 1 0 0 0 21 6m-3.69 8H9.72l-2-6h11.84z"></path>
+                        <path d="M10 18a2 2 0 1 0 0 4 2 2 0 1 0 0-4"></path>
+                        <path d="M17 18a2 2 0 1 0 0 4 2 2 0 1 0 0-4"></path>
+                    </svg>
+                    <span>Cart</span>
+                    <span class="cart-count" data-cart-count aria-live="polite">0</span>
+                </button>
+            </div>
+        </section>
+
+        <nav class="shop-category-nav" aria-label="Shop categories">
+            <a href="#clothing-heading">Clothing</a>
+            <a href="#accessories-heading">Accessories</a>
+            <a href="#stationery-heading">Stationery</a>
+            <a data-open-cart style="cursor: pointer;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <!-- Boxicons v4.0.0 https://boxicons.com | License https://docs.boxicons.com/free -->
+                    <path d="M21 6H7.05L5.94 2.68A1 1 0 0 0 4.99 2h-3v2h2.28l3.54 10.63A2 2 0 0 0 9.71 16h7.59a2 2 0 0 0 1.87-1.3l2.76-7.35c.11-.31.07-.65-.11-.92A1 1 0 0 0 21 6m-3.69 8H9.72l-2-6h11.84z"></path>
+                    <path d="M10 18a2 2 0 1 0 0 4 2 2 0 1 0 0-4"></path>
+                    <path d="M17 18a2 2 0 1 0 0 4 2 2 0 1 0 0-4"></path>
+                </svg>
+            </a>
+        </nav>
+
+        <section id="clothing" class="shop-category-section" aria-labelledby="clothing-heading">
+            <div class="gallery-header">
+                <h2 id="clothing-heading">Clothing</h2>
+            </div>
+            <div class="gallery clothing">
+            <article class="product-card" data-product-card data-id="everyday-menty-t-shirt" data-name="Everyday Menty T-Shirt" data-price="24.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Everyday Menty T-Shirt" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Everyday Menty T-Shirt</h4>
+                    <p class="product-description">A soft everyday tee with a simple Menty wordmark.</p>
+                    <p class="product-price no-select">$24.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="everyday-menty-t-shirt">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="take-it-one-day-hoodie" data-name="Take It One Day Hoodie" data-price="48.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Take It One Day Hoodie" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Take It One Day Hoodie</h4>
+                    <p class="product-description">A comfortable hoodie with a gentle reminder to take things one day at a time.</p>
+                    <p class="product-price no-select">$48.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="take-it-one-day-hoodie">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="menty-logo-crewneck" data-name="Menty Logo Crewneck" data-price="42.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Logo Crewneck" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Menty Logo Crewneck</h4>
+                    <p class="product-description">A relaxed crewneck sweatshirt for everyday wear.</p>
+                    <p class="product-price no-select">$42.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-logo-crewneck">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="progress-not-perfection-tee" data-name="Progress Not Perfection Tee" data-price="26.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Progress Not Perfection Tee" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Progress Not Perfection Tee</h4>
+                    <p class="product-description">A graphic tee celebrating small steps and steady progress.</p>
+                    <p class="product-price no-select">$26.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="progress-not-perfection-tee">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="comfort-colors-long-sleeve" data-name="Comfort Colors Long Sleeve" data-price="32.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Comfort Colors Long Sleeve" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Comfort Colors Long Sleeve</h4>
+                    <p class="product-description">A lightweight long-sleeve shirt with a minimal chest graphic.</p>
+                    <p class="product-price no-select">$32.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="comfort-colors-long-sleeve">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="menty-dad-hat" data-name="Menty Dad Hat" data-price="22.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Dad Hat" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Menty Dad Hat</h4>
+                    <p class="product-description">An adjustable cap embroidered with the Menty logo.</p>
+                    <p class="product-price no-select">$22.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-dad-hat">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="be-kind-to-your-mind-socks" data-name="Be Kind To Your Mind Socks" data-price="14.00" data-category="clothing">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Be Kind To Your Mind Socks" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Clothing</p>
+                    <h4>Be Kind To Your Mind Socks</h4>
+                    <p class="product-description">A soft pair of crew socks with a playful message.</p>
+                    <p class="product-price no-select">$14.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="be-kind-to-your-mind-socks">Add to Cart</button>
+                </div>
+            </article>
+            </div>
+        </section>
+
+        <section id="accessories" class="shop-category-section" aria-labelledby="accessories-heading">
+            <div class="gallery-header">
+                <h2 id="accessories-heading">Accessories</h2>
+            </div>
+            <div class="gallery accessories">
+            <article class="product-card" data-product-card data-id="menty-canvas-tote" data-name="Menty Canvas Tote" data-price="18.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Canvas Tote" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Menty Canvas Tote</h4>
+                    <p class="product-description">A reusable canvas tote for your everyday essentials.</p>
+                    <p class="product-price no-select">$18.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-canvas-tote">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="daily-reset-water-bottle" data-name="Daily Reset Water Bottle" data-price="24.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Daily Reset Water Bottle" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Daily Reset Water Bottle</h4>
+                    <p class="product-description">A reusable bottle to keep your water close throughout the day.</p>
+                    <p class="product-price no-select">$24.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="daily-reset-water-bottle">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="menty-enamel-pin" data-name="Menty Enamel Pin" data-price="9.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Enamel Pin" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Menty Enamel Pin</h4>
+                    <p class="product-description">A small enamel pin for bags, jackets, and pin boards.</p>
+                    <p class="product-price no-select">$9.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-enamel-pin">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="take-a-breath-keychain" data-name="Take A Breath Keychain" data-price="10.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Take A Breath Keychain" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Take A Breath Keychain</h4>
+                    <p class="product-description">A simple keychain with a small pause-and-breathe reminder.</p>
+                    <p class="product-price no-select">$10.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="take-a-breath-keychain">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="menty-phone-grip" data-name="Menty Phone Grip" data-price="12.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Phone Grip" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Menty Phone Grip</h4>
+                    <p class="product-description">A practical phone grip featuring the Menty mark.</p>
+                    <p class="product-price no-select">$12.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-phone-grip">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="everyday-pouch" data-name="Everyday Pouch" data-price="16.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Everyday Pouch" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Everyday Pouch</h4>
+                    <p class="product-description">A zip pouch for headphones, stationery, and small essentials.</p>
+                    <p class="product-price no-select">$16.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="everyday-pouch">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="menty-sticker-pack" data-name="Menty Sticker Pack" data-price="8.00" data-category="accessories">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Sticker Pack" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Accessories</p>
+                    <h4>Menty Sticker Pack</h4>
+                    <p class="product-description">A set of five colorful stickers for laptops and notebooks.</p>
+                    <p class="product-price no-select">$8.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-sticker-pack">Add to Cart</button>
+                </div>
+            </article>
+            </div>
+        </section>
+
+        <section id="stationery" class="shop-category-section" aria-labelledby="stationery-heading">
+            <div class="gallery-header">
+                <h2 id="stationery-heading">Stationery</h2>
+            </div>
+            <div class="gallery stationery">
+            <article class="product-card" data-product-card data-id="daily-check-in-journal" data-name="Daily Check-In Journal" data-price="18.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Daily Check-In Journal" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Daily Check-In Journal</h4>
+                    <p class="product-description">A guided space to reflect, write, and check in with yourself.</p>
+                    <p class="product-price no-select">$18.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="daily-check-in-journal">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="undated-weekly-planner" data-name="Undated Weekly Planner" data-price="16.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Undated Weekly Planner" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Undated Weekly Planner</h4>
+                    <p class="product-description">A flexible weekly planner for priorities, plans, and breaks.</p>
+                    <p class="product-price no-select">$16.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="undated-weekly-planner">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="mindful-moments-notepad" data-name="Mindful Moments Notepad" data-price="10.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Mindful Moments Notepad" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Mindful Moments Notepad</h4>
+                    <p class="product-description">A tear-off notepad for thoughts, reminders, and daily tasks.</p>
+                    <p class="product-price no-select">$10.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="mindful-moments-notepad">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="affirmation-card-set" data-name="Affirmation Card Set" data-price="14.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Affirmation Card Set" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Affirmation Card Set</h4>
+                    <p class="product-description">A set of 30 encouraging cards for reflection and encouragement.</p>
+                    <p class="product-price no-select">$14.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="affirmation-card-set">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="menty-gel-pen-set" data-name="Menty Gel Pen Set" data-price="7.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Menty Gel Pen Set" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Menty Gel Pen Set</h4>
+                    <p class="product-description">A set of three smooth-writing pens in Menty colors.</p>
+                    <p class="product-price no-select">$7.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="menty-gel-pen-set">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="notes-to-self-sticky-notes" data-name="Notes To Self Sticky Notes" data-price="6.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Notes To Self Sticky Notes" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Notes To Self Sticky Notes</h4>
+                    <p class="product-description">Colorful sticky notes for reminders and quick thoughts.</p>
+                    <p class="product-price no-select">$6.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="notes-to-self-sticky-notes">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-product-card data-id="reflection-bookmark" data-name="Reflection Bookmark" data-price="5.00" data-category="stationery">
+                <img src="assets/photos/sold out.png" alt="Product image placeholder for Reflection Bookmark" class="product-img" loading="lazy">
+                <div class="textbox">
+                    <p class="product-category">Stationery</p>
+                    <h4>Reflection Bookmark</h4>
+                    <p class="product-description">A sturdy bookmark with a thoughtful prompt.</p>
+                    <p class="product-price no-select">$5.00</p>
+                    <button class="add-to-cart" type="button" data-add-to-cart="reflection-bookmark">Add to Cart</button>
+                </div>
+            </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer-placeholder"></footer>
+
+    <!-- Cart backdrop and slide-out panel -->
+    <div class="cart-backdrop" data-cart-backdrop hidden></div>
+    <aside class="cart-panel" data-cart-panel role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" inert>
+        <div class="cart-panel-header">
+            <div>
+                <p class="subhead">Your selections</p>
+                <h2 id="cart-title">Shopping Cart</h2>
+            </div>
+            <button class="cart-close" type="button" data-close-cart aria-label="Close shopping cart">&times;</button>
+        </div>
+
+        <div class="cart-content" data-cart-content>
+            <p class="cart-empty" data-cart-empty>Your cart is currently empty.</p>
+            <div class="cart-items" data-cart-items></div>
+        </div>
+
+        <div class="cart-summary" data-cart-summary>
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <strong data-cart-subtotal>$0.00</strong>
+            </div>
+            <p class="cart-note">Shipping and any applicable taxes are calculated at checkout.</p>
+            <button class="button button-primary cart-checkout-button" type="button" data-start-checkout disabled>Continue to Checkout</button>
+        </div>
+
+        <form class="checkout-form" data-checkout-form hidden>
+            <button class="checkout-back" type="button" data-back-to-cart>&larr; Back to cart</button>
+            <h3>Checkout</h3>
+            <p class="checkout-demo-note">This is a demonstration checkout. No payment will be collected and no order will be submitted.</p>
+            <label for="checkout-name">Name</label>
+            <input id="checkout-name" name="name" type="text" autocomplete="name" required>
+            <label for="checkout-email">Email</label>
+            <input id="checkout-email" name="email" type="email" autocomplete="email" required>
+            <div class="cart-subtotal checkout-total">
+                <span>Order subtotal</span>
+                <strong data-checkout-subtotal>$0.00</strong>
+            </div>
+            <button class="button button-primary" type="submit">Place Demo Order</button>
+        </form>
+
+        <div class="checkout-confirmation" data-checkout-confirmation hidden role="status" aria-live="polite">
+            <h3>Thank you!</h3>
+            <p>Your demo order has been recorded for this session. No payment was processed, don't worry! This is a student project! Click 
+                <a href="disclaimer.html">here</a>
+                to know more about my project.
+            </p>
+            <button class="button button-primary" type="button" data-finish-checkout>Continue Shopping</button>
+        </div>
+    </aside>
+
+    <script src="js/script.js" defer></script>
+    <!-- <script src="js/shop.js" defer></script> -->
+</body>
+</html>
